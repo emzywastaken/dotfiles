@@ -53,6 +53,7 @@
     python3
     ripgrep
     rustup
+    tradingview
     unzip
     vim
     vscode.fhs
