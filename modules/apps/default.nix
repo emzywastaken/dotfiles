@@ -37,6 +37,7 @@
       "video/mp4" = ["vlc.desktop"];
     };
   };
+  services.asusd.enable = true;
 
   environment.systemPackages = with pkgs; [
     anki
