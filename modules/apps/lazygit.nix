@@ -19,10 +19,10 @@ in {
       xdg.config.files."lazygit/config.yml" = {
         generator = lib.generators.toYAML {};
         value = {
-          git.pagers = [
+          git.diffRenderers = [
             {
               colorArgs = "always";
-              pager = "${pkgs.delta}/bin/delta --dark --paging=never";
+              command = "${pkgs.delta}/bin/delta --dark --paging=never";
             }
           ];
         };
