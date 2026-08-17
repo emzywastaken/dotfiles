@@ -45,6 +45,7 @@
     brightnessctl
     element-desktop
     fd
+    flameshot
     fzf
     go
     helix
