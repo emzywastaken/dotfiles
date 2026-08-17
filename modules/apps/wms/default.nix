@@ -1,7 +1,7 @@
 {
   imports = [
     ./hyprland
-    ./qtile
+    # ./qtile
     ./niri
     ./oxwm.nix
   ];
